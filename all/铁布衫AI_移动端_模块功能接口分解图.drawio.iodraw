@@ -585,9 +585,6 @@
             <mxPoint x="1084" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n81" value="小程序登录、员工身份、企业开关、岗位和操作权限。未绑定员工不可进入工作数据。&#xa;系统编号对应总图页码；/api/、/ai/ 为原图路径前缀，不是完整地址。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="43" y="705" width="1530" height="46" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
