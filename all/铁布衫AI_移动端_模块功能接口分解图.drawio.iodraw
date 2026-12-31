@@ -92,21 +92,10 @@
             <mxPoint x="53" y="599" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n27" value="" style="group;" parent="1" vertex="1">
-          <mxGeometry x="66" y="691" width="555" height="160" as="geometry" />
-        </mxCell>
-        <mxCell id="n28" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#c2d1e5;strokeWidth=1.25;" parent="n27" vertex="1" connectable="0">
-          <mxGeometry width="555" height="160" as="geometry" />
-        </mxCell>
-        <mxCell id="n29" value="12  草稿与弱网同步" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=20;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n27" vertex="1" connectable="0">
-          <mxGeometry x="14" y="8" width="527" height="31" as="geometry" />
-        </mxCell>
-        <mxCell id="n30" value="本地草稿、待同步、已提交分开。联网后主动确认，先复核分工和版本，再传证据与执行动作。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=17;fontColor=#253A50;fontStyle=0;spacing=0;" parent="n27" vertex="1" connectable="0">
-          <mxGeometry x="14" y="45" width="527" height="100" as="geometry" />
-        </mxCell>
-        <mxCell id="e31" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#8daacf;strokeWidth=1.5;entryX=0;entryY=0.5;entryPerimeter=0;" parent="1" target="n27" edge="1">
+        <mxCell id="e31" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#8daacf;strokeWidth=1.5;entryX=0;entryY=0.5;entryPerimeter=0;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="53" y="771" as="sourcePoint" />
+            <mxPoint x="66" y="771" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="n32" value="" style="group;" parent="1" vertex="1">
