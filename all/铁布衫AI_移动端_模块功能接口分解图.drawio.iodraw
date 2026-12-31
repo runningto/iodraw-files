@@ -92,12 +92,6 @@
             <mxPoint x="53" y="599" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e31" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#8daacf;strokeWidth=1.5;entryX=0;entryY=0.5;entryPerimeter=0;" parent="1" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="53" y="771" as="sourcePoint" />
-            <mxPoint x="66" y="771" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="n32" value="" style="group;" parent="1" vertex="1">
           <mxGeometry x="639" y="260" width="576" height="64" as="geometry" />
         </mxCell>
