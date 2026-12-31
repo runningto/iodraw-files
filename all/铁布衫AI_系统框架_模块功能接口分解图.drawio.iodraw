@@ -3966,372 +3966,372 @@
     </mxGraphModel>
   </diagram>
   <diagram id="page15" name="15｜系统管理">
-    <mxGraphModel dx="1675" dy="1698" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2302" pageHeight="758" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="2074" dy="1098" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2302" pageHeight="758" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="n2" connectable="0" parent="1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=30;fontColor=#152C48;fontStyle=1;spacing=0;" value="15  系统管理 · 功能与接口分解" vertex="1">
-          <mxGeometry height="49" width="2218" x="42" y="18" as="geometry" />
+        <mxCell id="n2" value="15  系统管理 · 功能与接口分解" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=30;fontColor=#152C48;fontStyle=1;spacing=0;" parent="1" connectable="0" vertex="1">
+          <mxGeometry x="42" y="18" width="2218" height="49" as="geometry" />
         </mxCell>
-        <mxCell id="n4" connectable="0" parent="1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" value="蓝色：业务接口    绿色：AI 接口    紫色：原系统及第三方对接" vertex="1">
-          <mxGeometry height="25" width="2216" x="43" y="104" as="geometry" />
+        <mxCell id="n4" value="蓝色：业务接口    绿色：AI 接口    紫色：原系统及第三方对接" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" connectable="0" vertex="1">
+          <mxGeometry x="43" y="104" width="2216" height="25" as="geometry" />
         </mxCell>
-        <mxCell id="n5" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="62" width="650" x="826" y="146" as="geometry" />
+        <mxCell id="n5" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="826" y="146" width="650" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="n6" connectable="0" parent="n5" style="rounded=1;absoluteArcSize=1;arcSize=18;whiteSpace=wrap;html=0;fillColor=#7959A6;strokeColor=#7959A6;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="62" width="650" as="geometry" />
+        <mxCell id="n6" value="" style="rounded=1;absoluteArcSize=1;arcSize=18;whiteSpace=wrap;html=0;fillColor=#7959A6;strokeColor=#7959A6;strokeWidth=1.25;" parent="n5" connectable="0" vertex="1">
+          <mxGeometry width="650" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="n7" connectable="0" parent="n5" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=23;fontColor=#FFFFFF;fontStyle=1;spacing=0;" value="系统管理" vertex="1">
-          <mxGeometry height="34" width="650" y="1" as="geometry" />
+        <mxCell id="n7" value="系统管理" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=23;fontColor=#FFFFFF;fontStyle=1;spacing=0;" parent="n5" connectable="0" vertex="1">
+          <mxGeometry y="1" width="650" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n8" connectable="0" parent="n5" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#EAF2FE;fontStyle=0;spacing=0;" value="5 项功能  /  12 项关联接口" vertex="1">
-          <mxGeometry height="25" width="650" y="35" as="geometry" />
+        <mxCell id="n8" value="5 项功能  /  12 项关联接口" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#EAF2FE;fontStyle=0;spacing=0;" parent="n5" connectable="0" vertex="1">
+          <mxGeometry y="35" width="650" height="25" as="geometry" />
         </mxCell>
-        <mxCell id="e9" edge="1" parent="1" source="n5" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;exitX=0.50000;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e9" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;exitX=0.50000;exitY=1.00000;exitPerimeter=0;" parent="1" source="n5" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1151" y="234" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;">
+        <mxCell id="e10" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="255" y="234" as="sourcePoint" />
             <mxPoint x="2047" y="234" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n12">
+        <mxCell id="e11" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n12" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="255" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n12" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="430" x="40" y="259" as="geometry" />
+        <mxCell id="n12" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="40" y="259" width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n13" connectable="0" parent="n12" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="430" as="geometry" />
+        <mxCell id="n13" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n12" connectable="0" vertex="1">
+          <mxGeometry width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n14" connectable="0" parent="n12" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="15.01  身份认证与当前权限" vertex="1">
-          <mxGeometry height="55" width="410" x="10" as="geometry" />
+        <mxCell id="n14" value="15.01  身份认证与当前权限" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n12" connectable="0" vertex="1">
+          <mxGeometry x="10" width="410" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e15" edge="1" parent="1" source="n12" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e15" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;" parent="1" source="n12" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="48" y="626" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n17">
+        <mxCell id="e16" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n17" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="48" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n17" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="61" y="326" as="geometry" />
+        <mxCell id="n17" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="61" y="326" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n18" connectable="0" parent="n17" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n18" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n19" connectable="0" parent="n17" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-001   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n19" value="B-001   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n20" connectable="0" parent="n17" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="登录及会话认证" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n20" value="登录及会话认证" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n21" connectable="0" parent="n17" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="POST /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n21" value="POST /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e22" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n23">
+        <mxCell id="e22" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n23" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="48" y="504" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n23" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="61" y="448" as="geometry" />
+        <mxCell id="n23" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="61" y="448" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n24" connectable="0" parent="n23" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n24" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n23" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n25" connectable="0" parent="n23" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-002   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n25" value="B-002   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n23" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n26" connectable="0" parent="n23" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="当前用户及有效权限" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n26" value="当前用户及有效权限" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n23" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n27" connectable="0" parent="n23" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n27" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n23" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e28" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n29">
+        <mxCell id="e28" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n29" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="48" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n29" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="61" y="570" as="geometry" />
+        <mxCell id="n29" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="61" y="570" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n30" connectable="0" parent="n29" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f8f7fb;strokeColor=#d8cee6;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n30" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f8f7fb;strokeColor=#d8cee6;strokeWidth=1.25;" parent="n29" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n31" connectable="0" parent="n29" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#7857A9;fontStyle=1;spacing=0;" value="EXT-008   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n31" value="EXT-008   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#7857A9;fontStyle=1;spacing=0;" parent="n29" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n32" connectable="0" parent="n29" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="用户、角色及权限" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n32" value="用户、角色及权限" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n29" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="e34" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n35">
+        <mxCell id="e34" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n35" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="703" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n35" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="430" x="488" y="259" as="geometry" />
+        <mxCell id="n35" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="488" y="259" width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n36" connectable="0" parent="n35" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="430" as="geometry" />
+        <mxCell id="n36" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n35" connectable="0" vertex="1">
+          <mxGeometry width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n37" connectable="0" parent="n35" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="15.02  部门、岗位与人员管理" vertex="1">
-          <mxGeometry height="55" width="410" x="10" as="geometry" />
+        <mxCell id="n37" value="15.02  部门、岗位与人员管理" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n35" connectable="0" vertex="1">
+          <mxGeometry x="10" width="410" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e38" edge="1" parent="1" source="n35" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e38" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;" parent="1" source="n35" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="496" y="626" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e39" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n40">
+        <mxCell id="e39" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n40" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="496" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n40" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="509" y="326" as="geometry" />
+        <mxCell id="n40" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="509" y="326" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n41" connectable="0" parent="n40" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n41" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n42" connectable="0" parent="n40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-003   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n42" value="B-003   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n43" connectable="0" parent="n40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="查询企业组织树" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n43" value="查询企业组织树" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n44" connectable="0" parent="n40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n44" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e45" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n46">
+        <mxCell id="e45" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n46" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="496" y="504" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n46" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="509" y="448" as="geometry" />
+        <mxCell id="n46" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="509" y="448" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n47" connectable="0" parent="n46" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n47" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n46" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n48" connectable="0" parent="n46" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-004   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n48" value="B-004   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n46" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n49" connectable="0" parent="n46" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="部门与岗位维护" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n49" value="部门与岗位维护" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n46" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n50" connectable="0" parent="n46" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="POST /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n50" value="POST /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n46" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e51" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n52">
+        <mxCell id="e51" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n52" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="496" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n52" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="509" y="570" as="geometry" />
+        <mxCell id="n52" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="509" y="570" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n53" connectable="0" parent="n52" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n53" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n52" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n54" connectable="0" parent="n52" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-005   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n54" value="B-005   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n52" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n55" connectable="0" parent="n52" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="员工档案及岗位关联" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n55" value="员工档案及岗位关联" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n52" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n56" connectable="0" parent="n52" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET/POST /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n56" value="GET/POST /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n52" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e57" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n58">
+        <mxCell id="e57" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n58" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1151" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n58" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="430" x="936" y="259" as="geometry" />
+        <mxCell id="n58" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="936" y="259" width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n59" connectable="0" parent="n58" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="430" as="geometry" />
+        <mxCell id="n59" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n58" connectable="0" vertex="1">
+          <mxGeometry width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n60" connectable="0" parent="n58" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="15.03  角色及功能权限配置" vertex="1">
-          <mxGeometry height="55" width="410" x="10" as="geometry" />
+        <mxCell id="n60" value="15.03  角色及功能权限配置" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n58" connectable="0" vertex="1">
+          <mxGeometry x="10" width="410" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e61" edge="1" parent="1" source="n58" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e61" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;" parent="1" source="n58" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="944" y="504" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e62" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n63">
+        <mxCell id="e62" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n63" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="944" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n63" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="957" y="326" as="geometry" />
+        <mxCell id="n63" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="957" y="326" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n64" connectable="0" parent="n63" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n64" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n63" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n65" connectable="0" parent="n63" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-006   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n65" value="B-006   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n63" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n66" connectable="0" parent="n63" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="角色与菜单/操作权限配置" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n66" value="角色与菜单/操作权限配置" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n63" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n67" connectable="0" parent="n63" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET/POST /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n67" value="GET/POST /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n63" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e68" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n69">
+        <mxCell id="e68" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n69" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="944" y="504" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n69" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="957" y="448" as="geometry" />
+        <mxCell id="n69" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="957" y="448" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n70" connectable="0" parent="n69" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n70" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n69" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n71" connectable="0" parent="n69" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-007   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n71" value="B-007   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n69" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n72" connectable="0" parent="n69" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="人员角色分配" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n72" value="人员角色分配" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n69" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n73" connectable="0" parent="n69" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="PUT /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n73" value="PUT /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n69" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e74" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n75">
+        <mxCell id="e74" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n75" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1599" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n75" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="430" x="1384" y="259" as="geometry" />
+        <mxCell id="n75" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1384" y="259" width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n76" connectable="0" parent="n75" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="430" as="geometry" />
+        <mxCell id="n76" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n75" connectable="0" vertex="1">
+          <mxGeometry width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n77" connectable="0" parent="n75" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="15.04  系统配置与项目流开关" vertex="1">
-          <mxGeometry height="55" width="410" x="10" as="geometry" />
+        <mxCell id="n77" value="15.04  系统配置与项目流开关" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n75" connectable="0" vertex="1">
+          <mxGeometry x="10" width="410" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e78" edge="1" parent="1" source="n75" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e78" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;" parent="1" source="n75" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1392" y="382" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e79" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n80">
+        <mxCell id="e79" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n80" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1392" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n80" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="1405" y="326" as="geometry" />
+        <mxCell id="n80" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1405" y="326" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n81" connectable="0" parent="n80" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n81" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n80" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n82" connectable="0" parent="n80" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-008   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n82" value="B-008   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n80" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n83" connectable="0" parent="n80" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="企业功能开关" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n83" value="企业功能开关" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n80" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n84" connectable="0" parent="n80" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n84" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n80" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e85" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n86">
+        <mxCell id="e85" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n86" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="2047" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n86" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="430" x="1832" y="259" as="geometry" />
+        <mxCell id="n86" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1832" y="259" width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n87" connectable="0" parent="n86" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="430" as="geometry" />
+        <mxCell id="n87" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n86" connectable="0" vertex="1">
+          <mxGeometry width="430" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n88" connectable="0" parent="n86" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="15.05  企业初始化核验及发布" vertex="1">
-          <mxGeometry height="55" width="410" x="10" as="geometry" />
+        <mxCell id="n88" value="15.05  企业初始化核验及发布" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n86" connectable="0" vertex="1">
+          <mxGeometry x="10" width="410" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e89" edge="1" parent="1" source="n86" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e89" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01860;exitY=1.00000;exitPerimeter=0;" parent="1" source="n86" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1840" y="626" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e90" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n91">
+        <mxCell id="e90" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n91" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1840" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n91" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="1853" y="326" as="geometry" />
+        <mxCell id="n91" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1853" y="326" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n92" connectable="0" parent="n91" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n92" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n91" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n93" connectable="0" parent="n91" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-009   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n93" value="B-009   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n91" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n94" connectable="0" parent="n91" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="初始化状态及核验清单" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n94" value="初始化状态及核验清单" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n91" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n95" connectable="0" parent="n91" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n95" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n91" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e96" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n97">
+        <mxCell id="e96" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n97" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1840" y="504" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n97" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="1853" y="448" as="geometry" />
+        <mxCell id="n97" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1853" y="448" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n98" connectable="0" parent="n97" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n98" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n97" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n99" connectable="0" parent="n97" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-010   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n99" value="B-010   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n97" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n100" connectable="0" parent="n97" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="初始化组织" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n100" value="初始化组织" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n97" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n101" connectable="0" parent="n97" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="POST /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n101" value="POST /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n97" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e102" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n103">
+        <mxCell id="e102" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n103" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1840" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n103" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="409" x="1853" y="570" as="geometry" />
+        <mxCell id="n103" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1853" y="570" width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n104" connectable="0" parent="n103" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="409" as="geometry" />
+        <mxCell id="n104" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n103" connectable="0" vertex="1">
+          <mxGeometry width="409" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n105" connectable="0" parent="n103" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-011   /   P0" vertex="1">
-          <mxGeometry height="23" width="385" x="12" y="6" as="geometry" />
+        <mxCell id="n105" value="B-011   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n103" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="385" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n106" connectable="0" parent="n103" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="发布正式组织" vertex="1">
-          <mxGeometry height="34" width="385" x="12" y="31" as="geometry" />
+        <mxCell id="n106" value="发布正式组织" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n103" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="385" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n107" connectable="0" parent="n103" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="POST /api/" vertex="1">
-          <mxGeometry height="39" width="385" x="12" y="68" as="geometry" />
+        <mxCell id="n107" value="POST /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n103" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="385" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e108" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#DCE5EE;strokeWidth=1;">
+        <mxCell id="e108" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#DCE5EE;strokeWidth=1;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="40" y="712" as="sourcePoint" />
             <mxPoint x="2262" y="712" as="targetPoint" />
@@ -4341,194 +4341,194 @@
     </mxGraphModel>
   </diagram>
   <diagram id="page16" name="16｜个人中心">
-    <mxGraphModel dx="1173" dy="1189" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1616" pageHeight="758" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="2074" dy="1098" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1616" pageHeight="758" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="n2" connectable="0" parent="1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=30;fontColor=#152C48;fontStyle=1;spacing=0;" value="16  个人中心 · 功能与接口分解" vertex="1">
-          <mxGeometry height="49" width="1532" x="42" y="18" as="geometry" />
+        <mxCell id="n2" value="16  个人中心 · 功能与接口分解" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=30;fontColor=#152C48;fontStyle=1;spacing=0;" parent="1" connectable="0" vertex="1">
+          <mxGeometry x="42" y="18" width="1532" height="49" as="geometry" />
         </mxCell>
-        <mxCell id="n4" connectable="0" parent="1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" value="蓝色：业务接口 &#xa;绿色：AI 接口 &#xa;紫色：原系统及第三方对接" vertex="1">
-          <mxGeometry height="67" width="1530" x="41" y="73" as="geometry" />
+        <mxCell id="n4" value="蓝色：业务接口 &#xa;绿色：AI 接口 &#xa;紫色：原系统及第三方对接" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" connectable="0" vertex="1">
+          <mxGeometry x="41" y="73" width="1530" height="67" as="geometry" />
         </mxCell>
-        <mxCell id="n5" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="62" width="650" x="483" y="146" as="geometry" />
+        <mxCell id="n5" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="483" y="146" width="650" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="n6" connectable="0" parent="n5" style="rounded=1;absoluteArcSize=1;arcSize=18;whiteSpace=wrap;html=0;fillColor=#7959A6;strokeColor=#7959A6;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="62" width="650" as="geometry" />
+        <mxCell id="n6" value="" style="rounded=1;absoluteArcSize=1;arcSize=18;whiteSpace=wrap;html=0;fillColor=#7959A6;strokeColor=#7959A6;strokeWidth=1.25;" parent="n5" connectable="0" vertex="1">
+          <mxGeometry width="650" height="62" as="geometry" />
         </mxCell>
-        <mxCell id="n7" connectable="0" parent="n5" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=23;fontColor=#FFFFFF;fontStyle=1;spacing=0;" value="个人中心" vertex="1">
-          <mxGeometry height="34" width="650" y="14" as="geometry" />
+        <mxCell id="n7" value="个人中心" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=23;fontColor=#FFFFFF;fontStyle=1;spacing=0;" parent="n5" connectable="0" vertex="1">
+          <mxGeometry y="14" width="650" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="e9" edge="1" parent="1" source="n5" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;exitX=0.50000;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e9" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;exitX=0.50000;exitY=1.00000;exitPerimeter=0;" parent="1" source="n5" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="808" y="234" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e10" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;">
+        <mxCell id="e10" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="290" y="234" as="sourcePoint" />
             <mxPoint x="1326" y="234" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e11" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n12">
+        <mxCell id="e11" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n12" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="290" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n12" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="500" x="40" y="259" as="geometry" />
+        <mxCell id="n12" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="40" y="259" width="500" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n13" connectable="0" parent="n12" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="500" as="geometry" />
+        <mxCell id="n13" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n12" connectable="0" vertex="1">
+          <mxGeometry width="500" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n14" connectable="0" parent="n12" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="16.01  个人基本信息与资料" vertex="1">
-          <mxGeometry height="55" width="480" x="10" as="geometry" />
+        <mxCell id="n14" value="16.01  个人基本信息与资料" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n12" connectable="0" vertex="1">
+          <mxGeometry x="10" width="480" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e15" edge="1" parent="1" source="n12" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01600;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e15" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01600;exitY=1.00000;exitPerimeter=0;" parent="1" source="n12" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="48" y="382" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e16" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n17">
+        <mxCell id="e16" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n17" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="48" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n17" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="479" x="61" y="326" as="geometry" />
+        <mxCell id="n17" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="61" y="326" width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n18" connectable="0" parent="n17" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="479" as="geometry" />
+        <mxCell id="n18" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n19" connectable="0" parent="n17" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-012   /   P1" vertex="1">
-          <mxGeometry height="23" width="455" x="12" y="6" as="geometry" />
+        <mxCell id="n19" value="B-012   /   P1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="455" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n20" connectable="0" parent="n17" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="个人档案查询维护" vertex="1">
-          <mxGeometry height="34" width="455" x="12" y="31" as="geometry" />
+        <mxCell id="n20" value="个人档案查询维护" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="455" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n21" connectable="0" parent="n17" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="455" x="12" y="68" as="geometry" />
+        <mxCell id="n21" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n17" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="455" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e22" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n23">
+        <mxCell id="e22" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n23" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="808" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n23" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="500" x="558" y="259" as="geometry" />
+        <mxCell id="n23" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="558" y="259" width="500" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n24" connectable="0" parent="n23" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="500" as="geometry" />
+        <mxCell id="n24" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n23" connectable="0" vertex="1">
+          <mxGeometry width="500" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n25" connectable="0" parent="n23" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="16.02  部门岗位及职责信息" vertex="1">
-          <mxGeometry height="55" width="480" x="10" as="geometry" />
+        <mxCell id="n25" value="16.02  部门岗位及职责信息" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n23" connectable="0" vertex="1">
+          <mxGeometry x="10" width="480" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e26" edge="1" parent="1" source="n23" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01600;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e26" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01600;exitY=1.00000;exitPerimeter=0;" parent="1" source="n23" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="566" y="626" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e27" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n28">
+        <mxCell id="e27" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n28" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="566" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n28" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="479" x="579" y="326" as="geometry" />
+        <mxCell id="n28" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="579" y="326" width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n29" connectable="0" parent="n28" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="479" as="geometry" />
+        <mxCell id="n29" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n28" connectable="0" vertex="1">
+          <mxGeometry width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n30" connectable="0" parent="n28" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-012   /   P1" vertex="1">
-          <mxGeometry height="23" width="455" x="12" y="6" as="geometry" />
+        <mxCell id="n30" value="B-012   /   P1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n28" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="455" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n31" connectable="0" parent="n28" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="个人档案查询维护" vertex="1">
-          <mxGeometry height="34" width="455" x="12" y="31" as="geometry" />
+        <mxCell id="n31" value="个人档案查询维护" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n28" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="455" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n32" connectable="0" parent="n28" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="455" x="12" y="68" as="geometry" />
+        <mxCell id="n32" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n28" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="455" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e33" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n34">
+        <mxCell id="e33" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n34" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="566" y="504" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n34" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="479" x="579" y="448" as="geometry" />
+        <mxCell id="n34" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="579" y="448" width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n35" connectable="0" parent="n34" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="479" as="geometry" />
+        <mxCell id="n35" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n34" connectable="0" vertex="1">
+          <mxGeometry width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n36" connectable="0" parent="n34" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-002   /   P0" vertex="1">
-          <mxGeometry height="23" width="455" x="12" y="6" as="geometry" />
+        <mxCell id="n36" value="B-002   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n34" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="455" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n37" connectable="0" parent="n34" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="当前用户及有效权限" vertex="1">
-          <mxGeometry height="34" width="455" x="12" y="31" as="geometry" />
+        <mxCell id="n37" value="当前用户及有效权限" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n34" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="455" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n38" connectable="0" parent="n34" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="455" x="12" y="68" as="geometry" />
+        <mxCell id="n38" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n34" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="455" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e39" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n40">
+        <mxCell id="e39" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n40" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="566" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n40" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="479" x="579" y="570" as="geometry" />
+        <mxCell id="n40" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="579" y="570" width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n41" connectable="0" parent="n40" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="479" as="geometry" />
+        <mxCell id="n41" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n42" connectable="0" parent="n40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-003   /   P0" vertex="1">
-          <mxGeometry height="23" width="455" x="12" y="6" as="geometry" />
+        <mxCell id="n42" value="B-003   /   P0" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="455" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n43" connectable="0" parent="n40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="查询正式组织树" vertex="1">
-          <mxGeometry height="34" width="455" x="12" y="31" as="geometry" />
+        <mxCell id="n43" value="查询正式组织树" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="455" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n44" connectable="0" parent="n40" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="455" x="12" y="68" as="geometry" />
+        <mxCell id="n44" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n40" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="455" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e45" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="n46">
+        <mxCell id="e45" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#B3C1D2;strokeWidth=1.5;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" parent="1" target="n46" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1326" y="234" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n46" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="55" width="500" x="1076" y="259" as="geometry" />
+        <mxCell id="n46" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1076" y="259" width="500" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n47" connectable="0" parent="n46" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="55" width="500" as="geometry" />
+        <mxCell id="n47" value="" style="rounded=1;absoluteArcSize=1;arcSize=16;whiteSpace=wrap;html=0;fillColor=#e3dcec;strokeColor=#bcacd2;strokeWidth=1.25;" parent="n46" connectable="0" vertex="1">
+          <mxGeometry width="500" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="n48" connectable="0" parent="n46" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" value="16.03  兼职任命与证书资质" vertex="1">
-          <mxGeometry height="55" width="480" x="10" as="geometry" />
+        <mxCell id="n48" value="16.03  兼职任命与证书资质" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=center;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=19;fontColor=#7959A6;fontStyle=1;spacing=0;" parent="n46" connectable="0" vertex="1">
+          <mxGeometry x="10" width="480" height="55" as="geometry" />
         </mxCell>
-        <mxCell id="e49" edge="1" parent="1" source="n46" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01600;exitY=1.00000;exitPerimeter=0;">
+        <mxCell id="e49" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;exitX=0.01600;exitY=1.00000;exitPerimeter=0;" parent="1" source="n46" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1084" y="382" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e50" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" target="n51">
+        <mxCell id="e50" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#b9a9d1;strokeWidth=1.5;entryX=0.00000;entryY=0.50000;entryPerimeter=0;" parent="1" target="n51" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="1084" y="382" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n51" parent="1" style="group;" value="" vertex="1">
-          <mxGeometry height="112" width="479" x="1097" y="326" as="geometry" />
+        <mxCell id="n51" value="" style="group;" parent="1" vertex="1">
+          <mxGeometry x="1097" y="326" width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n52" connectable="0" parent="n51" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" value="" vertex="1">
-          <mxGeometry height="112" width="479" as="geometry" />
+        <mxCell id="n52" value="" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#f4f7fa;strokeColor=#bfcfe4;strokeWidth=1.25;" parent="n51" connectable="0" vertex="1">
+          <mxGeometry width="479" height="112" as="geometry" />
         </mxCell>
-        <mxCell id="n53" connectable="0" parent="n51" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" value="B-012   /   P1" vertex="1">
-          <mxGeometry height="23" width="455" x="12" y="6" as="geometry" />
+        <mxCell id="n53" value="B-012   /   P1" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#245BA2;fontStyle=1;spacing=0;" parent="n51" connectable="0" vertex="1">
+          <mxGeometry x="12" y="6" width="455" height="23" as="geometry" />
         </mxCell>
-        <mxCell id="n54" connectable="0" parent="n51" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" value="个人档案查询维护" vertex="1">
-          <mxGeometry height="34" width="455" x="12" y="31" as="geometry" />
+        <mxCell id="n54" value="个人档案查询维护" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n51" connectable="0" vertex="1">
+          <mxGeometry x="12" y="31" width="455" height="34" as="geometry" />
         </mxCell>
-        <mxCell id="n55" connectable="0" parent="n51" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" value="GET /api/" vertex="1">
-          <mxGeometry height="39" width="455" x="12" y="68" as="geometry" />
+        <mxCell id="n55" value="GET /api/" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n51" connectable="0" vertex="1">
+          <mxGeometry x="12" y="68" width="455" height="39" as="geometry" />
         </mxCell>
-        <mxCell id="e56" edge="1" parent="1" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#DCE5EE;strokeWidth=1;">
+        <mxCell id="e56" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#DCE5EE;strokeWidth=1;" parent="1" edge="1">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="40" y="712" as="sourcePoint" />
             <mxPoint x="1576" y="712" as="targetPoint" />
