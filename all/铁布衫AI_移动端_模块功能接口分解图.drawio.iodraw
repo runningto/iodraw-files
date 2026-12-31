@@ -845,9 +845,6 @@
             <mxPoint x="1084" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n75" value="共用本人待办口径。提醒看前三条，打开具体节点；从最近工作回看进度，不发起流程。&#xa;系统编号对应总图页码；/api/、/ai/ 为原图路径前缀，不是完整地址。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="43" y="705" width="1530" height="46" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -1546,7 +1543,7 @@
             <mxPoint x="1602" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n104" value="检查、逐项确认、通用反馈、拍照反馈、信息采集及签到。执行方式决定必填项和结果。&#xa;系统编号对应总图页码；/api/、/ai/ 为原图路径前缀，不是完整地址。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
+        <mxCell id="n104" value="检查、逐项确认、通用反馈、拍照反馈、信息采集及签到。执行方式决定必填项和结果。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
           <mxGeometry x="43" y="705" width="2048" height="46" as="geometry" />
         </mxCell>
       </root>
