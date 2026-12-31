@@ -1515,7 +1515,7 @@
         <mxCell id="n95" value="办理材料分析 草稿回填" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=18;fontColor=#233A4F;fontStyle=1;spacing=0;" parent="n92" vertex="1" connectable="0">
           <mxGeometry x="12" y="30" width="455" height="31" as="geometry" />
         </mxCell>
-        <mxCell id="n96" value="POST /api/&#xa;根据本次材料生成建议，不代替现场判断" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n92" vertex="1" connectable="0">
+        <mxCell id="n96" value="POST /ai/&#xa;根据本次材料生成建议，不代替现场判断" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=14;fontColor=#64778A;fontStyle=0;spacing=0;" parent="n92" vertex="1" connectable="0">
           <mxGeometry x="12" y="62" width="455" height="45" as="geometry" />
         </mxCell>
         <mxCell id="e97" style="endArrow=none;startArrow=none;html=1;rounded=0;strokeColor=#8daacf;strokeWidth=1.5;entryX=0;entryY=0.5;entryPerimeter=0;" parent="1" target="n92" edge="1">
