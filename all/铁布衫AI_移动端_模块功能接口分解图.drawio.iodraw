@@ -1187,9 +1187,6 @@
             <mxPoint x="1602" y="626" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n98" value="以当前节点为入口。区分工作、任务、业务三种编号。暂存、交回核对、退回补办相互独立。&#xa;系统编号对应总图页码；/api/、/ai/ 为原图路径前缀，不是完整地址。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="43" y="705" width="2048" height="46" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
