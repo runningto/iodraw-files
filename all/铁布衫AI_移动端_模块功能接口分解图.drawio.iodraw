@@ -3574,7 +3574,7 @@
             <mxPoint x="1084" y="504" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="n75" value="个人中心二级入口。按业务查看任务、过程、结果和证据。归档与资料管理保留在网页端。&#xa;系统编号对应总图页码；/api/、/ai/ 为原图路径前缀，不是完整地址。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
+        <mxCell id="n75" value="个人中心二级入口。按业务查看任务、过程、结果和证据。归档与资料管理保留在网页端。" style="text;html=0;strokeColor=none;fillColor=none;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=middle;fontFamily=Noto Sans CJK SC;fontSize=15;fontColor=#556A81;fontStyle=0;spacing=0;" parent="1" vertex="1" connectable="0">
           <mxGeometry x="43" y="705" width="1530" height="46" as="geometry" />
         </mxCell>
       </root>
